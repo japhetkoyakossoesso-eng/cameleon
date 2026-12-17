@@ -1,0 +1,16 @@
+# Fichiers de compilation OCaml
+*.cmi
+*.cmo
+*.cmx
+*.o
+_build/
+
+# Executables
+quiz
+jeu
+
+# Archive de rendu
+PROJET_*.zip
+
+# Mac
+.DS_Store
